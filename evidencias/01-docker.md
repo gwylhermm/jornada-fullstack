@@ -41,10 +41,10 @@
 ## Capturas de tela
 
 - Build: `01-build.png`
-- Imagem e container: `01-ps.png`
-- HTTP 200: `01-curl.png`
-- Página no navegador: `01-pagina.png`
-- Filtro "React": `01-filtro-react.png`
+- Imagem e container: `02-ps.png`
+- HTTP 200: `03-curl.png`
+- Página no navegador: `04-pagina.png`
+- Filtro "React": `05-filtro-react.png`
 
 ## Explicações
 
